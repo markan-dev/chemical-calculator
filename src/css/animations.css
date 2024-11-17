@@ -1,0 +1,31 @@
+@keyframes boom-input {
+    0% {
+        background-color: var(--main-font-color);
+        transform: scale(1.03, 1.1);
+    }
+}
+
+@keyframes fade-in-output {
+    0% {
+        opacity: 0;
+    }
+}
+
+@keyframes input-typing {
+    0% {
+        background-color: var(--input-typing-bg-color);
+    }
+}
+
+@keyframes input-typing-error {
+    0% {
+        border-color: var(--error-color);
+        box-shadow: 0 0 var(--main-box-shadow) var(--error-color);
+    }
+}
+
+@keyframes alert-boom {
+    0% {
+        color: var(--error-color);
+    }
+}
