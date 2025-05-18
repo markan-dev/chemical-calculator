@@ -2,7 +2,7 @@
 
 ## Overview
 
-**chemicalCalculator** is a calculator app written in `JavaScript`.
+**chemicalCalculator** is a calculator app written in `JavaScript` with atmospheric sounds.
 
 ### Features
 
