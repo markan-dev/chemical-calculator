@@ -1,8 +1,23 @@
-# ChemicalCalculator 
-This is chamical calculator created in JS.  
-It can:  
-* calculate percentage composition
-* display element info
-* convert to empirical formula
-  
-It's doesn't support parentheses.
+# chemicalCalculator
+
+## Overview
+
+**chemicalCalculator** is a calculator app written in `JavaScript`.
+
+### Features
+
+- **calculate percentage composition**
+- **display element info**
+- **convert to empirical formula**
+
+> **Note** It doesn't support parentheses.
+
+![showcase](examples/showcase.gif)
+
+## Running
+
+Just open the [index.html](index.html).
+
+## License
+
+This project is licensed under the `MIT` License. See the [LICENSE](LICENSE) file for details.
