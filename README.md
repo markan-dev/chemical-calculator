@@ -1,8 +1,14 @@
-# chemicalCalculator
+# Chemical Calculator
 
 ## Overview
 
-**chemicalCalculator** is a calculator app written in `JavaScript` with a formatted input field and atmospheric sounds.
+![showcase](examples/showcase.gif)
+
+> [!NOTE]
+> This project is hosted on <https://markan.codeberg.page/chemicalCalculator>.
+
+**Chemical Calculator** is a calculator written in `JavaScript` with a formatted
+input field and atmospheric sounds.
 
 ### Features
 
@@ -12,12 +18,11 @@
 
 > **Note** It doesn't support parentheses.
 
-![showcase](examples/showcase.gif)
-
 ## Running
 
 Just open the [index.html](index.html).
 
 ## License
 
-This project is licensed under the `MIT` License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the `MIT` License. See the [LICENSE](LICENSE)
+file for details.
