@@ -5,7 +5,7 @@
 ![showcase](examples/showcase.gif)
 
 > [!NOTE]
-> This project is hosted on <https://markan.codeberg.page/chemicalCalculator>.
+> This project is hosted on <https://markan.codeberg.page/chemical-calculator>.
 
 **Chemical Calculator** is a calculator written in `JavaScript` with a formatted
 input field and atmospheric sounds.
