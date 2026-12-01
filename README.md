@@ -1,8 +1,8 @@
 # Chemical Calculator
 
-## Overview
-
 ![showcase](examples/showcase.gif)
+
+## Overview
 
 > [!NOTE]
 > This project is hosted on <https://markan.codeberg.page/chemical-calculator>.
